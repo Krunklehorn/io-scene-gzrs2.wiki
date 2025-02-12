@@ -10,6 +10,6 @@ To get started, we'll create a simple box...
     * If your geometry appears black, navigate to the world tab and run "Toggle Lightmap Mix" or try re-applying the preset.
 4. Export your map (.rs) and load it in your test client.
 
-*Pro Tip: The character collision cylinder is only 1.8m tall, but mappers should keep ceilings at least 3 meters high to account for the third-person camera.*
+*Pro Tip: Keep ceilings at least 5 meters tall to account for the third-person camera. For reference, the character collision cylinder is 1.8m high.*
 
 [[<- Prev|Installation-and-Usage]] [[Next ->|Architecture:-Thinking-Outside-The-Box]]
