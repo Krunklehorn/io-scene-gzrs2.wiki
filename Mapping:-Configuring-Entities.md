@@ -15,6 +15,6 @@ Things like spawn points, powerups and ambient sounds are configured using empti
 
 [[<- Prev|Mapping:-Configuring-Lights]]  
 
-[[Cloth Physics|Bonus:-Cloth-Physics]]  
+[[Cloth Physics ->|Bonus:-Cloth-Physics]]  
 
-[[Lightmap Baking|Lightmap Baking:-Preparation]]
+[[Lightmap Baking ->|Lightmap Baking:-Preparation]]
