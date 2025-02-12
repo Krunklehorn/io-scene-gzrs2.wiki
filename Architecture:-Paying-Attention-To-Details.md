@@ -17,4 +17,4 @@ Let's see the problem in action...
 
 *Pro Tip: Empties marked as "Occlusion" planes can be used to specify bsptree and octree cuts manually, similar to Radiant/Hammer "Hint" brushes. Recommended for experienced mappers only.*
 
-[[<- Prev|Mapping:-Thinking-Outside-The-Box]] [[Next ->|Mapping:-Configuring-Materials]]
+[[<- Prev|Architecture:-Thinking-Outside-The-Box]] [[Next ->|Visuals:-Configuring-Materials]]
