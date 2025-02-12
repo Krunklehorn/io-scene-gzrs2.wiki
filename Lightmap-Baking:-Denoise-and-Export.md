@@ -1,0 +1,16 @@
+Blender's denoiser currently only applies to the 'Combined' pass, which includes the surface color.
+
+Since we only want surface lighting, we have to denoise manually.
+
+1. Open the compositor, enable "Use Nodes" and delete all the nodes inside.
+2. Add a "Viewer" node and disable alpha.
+3. Add an "Image" node and select your lightmap image.
+4. Add a "Denoise" node and disable HDR.
+5. Plug the image sockets between the nodes in this order: Image->Denoise->Viewer
+6. Open the image editor and switch to the "Viewer" image.
+7. Toggle the viewer node's alpha switch on and off to force it to update. (Oh, Blender)
+8. Save the image and overwrite the lightmap you previously saved to disk.
+    * Make sure it's a PNG set to RGB at 16 bits! Blender likes to switch back to 8 all the time. It's annoying.
+9. Switch the image editor to your original, noisy lightmap and select "Image->Reload". Presto!
+10. Double check that your bake mesh's type is set to "None".
+11. Export and test.
