@@ -12,4 +12,4 @@ To get started, we'll create a simple box...
 
 *Pro Tip: The character collision cylinder is only 1.8m tall, but mappers should keep ceilings at least 3 meters high to account for the third-person camera.*
 
-[Next ->](https://github.com/Krunklehorn/io-scene-gzrs2/wiki/Thinking-Outside-The-Box)
+[<- Prev](https://github.com/Krunklehorn/io-scene-gzrs2/wiki/Installation-and-Usage) [Next ->](https://github.com/Krunklehorn/io-scene-gzrs2/wiki/Thinking-Outside-The-Box)
