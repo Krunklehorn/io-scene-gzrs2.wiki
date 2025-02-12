@@ -12,4 +12,4 @@ During development it may be convenient to join all meshes into one. This is fin
     * Use the override controls in the Material->Realspace panel to specify a sub-directory if desired.
 7. Export and test.
 
-[[<- Prev|Mapping:-Paying-Attention-To-Details]] [[Next ->|Mapping:-Configuring-Lights]]
+[[<- Prev|Architecture:-Paying-Attention-To-Details]] [[Next ->|Visuals:-Configuring-Lights]]
