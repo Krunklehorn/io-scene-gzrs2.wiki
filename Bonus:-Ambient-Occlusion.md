@@ -12,3 +12,5 @@ Although unrealistic, it's always a nice touch. Advanced users should consider b
 8. Export and test.
 
 *Pro Tip: Lightmap color is multiplicative, but lightmaps can do more than just shading. Try breaking up repetitious surfaces by adding dirt, rust, puddles or even graffiti. Mappers are encouraged to try their best and make GunZ look beautiful. Who knows, maybe the community will host a contest sometime.*
+
+[[<- Prev|Lightmap Baking:-Denoise-and-Export]]
