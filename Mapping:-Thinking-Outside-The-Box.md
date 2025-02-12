@@ -12,4 +12,4 @@ Instead of managing two versions of our map, one visual and one physical, we can
 
 *Pro Tip: Re-import the resulting .col file and look at the mesh labeled "_Solid". See how it cuts off beyond the fake ceiling? All that space up there can be filled with whatever you want. The same can be done for windows, walkways and other openings. If you separate external geometry but keep openings sealed by collision, you can surround your maps with trees, buildings, mountains or even a giant sky prop. This is the basic technique used by MAIET in all outdoor maps.*
 
-[<- Prev](https://github.com/Krunklehorn/io-scene-gzrs2/wiki/Thinking-Inside-The-Box) [Next ->]()
+[[<- Prev|Mapping:-Thinking-Inside-The-Box]] [[Next ->|Mapping:-Paying-Attention-To-Details]
