@@ -1,7 +1,3 @@
-***This plugin will only support the v4.2 branch until further notice. Don't update Blender's major version.***
-
-![Beta Select](https://github.com/Krunklehorn/io-scene-gzrs2/blob/main/meta/steambetaselect_241122.jpg)
-
 1. Download the latest release from the GitHub page.
     * Do not extract the files!
 2. Open Blender and navigate to Edit -> Preferences -> Add-ons -> Install from Disk...
@@ -18,5 +14,9 @@
 6. Navigate to File -> Import and choose your format.
     * Warnings and errors are displayed in the [Info area](https://docs.blender.org/manual/en/latest/interface/window_system/areas.html).
     * Logging outputs to the [System console](https://docs.blender.org/manual/en/latest/advanced/command_line/launch/windows.html#:~:text=To%20display%20the,Toggle%20System%20Console), not the Python console.
+
+***Don't update Blender's major version. This plugin will only support the v4.2 branch until further notice.***
+
+![Beta Select](https://github.com/Krunklehorn/io-scene-gzrs2/blob/main/meta/steambetaselect_241122.jpg)
 
 [[<- Prev|https://github.com/Krunklehorn/io-scene-gzrs2/wiki]] [[Next ->|Architecture:-Thinking-Inside-The-Box]]
