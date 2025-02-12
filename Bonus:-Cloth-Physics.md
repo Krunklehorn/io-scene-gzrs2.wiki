@@ -29,3 +29,5 @@ Mappers can use this to create things like flags or curtains with extra controls
 *Pro Tip: Painting with the brush tools may end up smearing the colors causing vertices to change their behavior. Make use of the Vertex Selection Mask and Set Vertex Colors (Ctrl + X) tools for better control.*
 
 *Pro Tip: A single .elu can contain multiple flag meshes, but only the one matching the naming convention will be configurable by flag.xml's extra properties. For best results, always make flag meshes independant and uniquely named.*
+
+[[<- Prev|Gameplay:-Configuring-Entities]]
