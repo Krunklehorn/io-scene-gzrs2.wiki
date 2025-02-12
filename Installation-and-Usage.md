@@ -1,3 +1,7 @@
+***This plugin will only support the v4.2 branch until further notice. Don't update Blender's major version.***
+
+![Beta Select](https://github.com/Krunklehorn/io-scene-gzrs2/blob/main/meta/steambetaselect_241122.jpg)
+
 1. Download the latest release from the GitHub page.
     * Do not extract the files!
 2. Open Blender and navigate to Edit -> Preferences -> Add-ons -> Install from Disk...
