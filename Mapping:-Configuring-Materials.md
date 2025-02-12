@@ -11,3 +11,5 @@ During development it may be convenient to join all meshes into one. This is fin
 6. Copy your images to the output directory of your map.
     * Use the override controls in the Material->Realspace panel to specify a sub-directory if desired.
 7. Export and test.
+
+[[<- Prev|Mapping:-Paying-Attention-To-Details]] [[Next ->|Mapping:-Configuring-Lights]]
