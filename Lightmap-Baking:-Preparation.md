@@ -26,3 +26,5 @@ Lights in Realspace don't affect world geometry. We have to bake a lightmap to g
     * Clear Image: Enabled
     * Margin Type: Adjacent Faces
     * Margin Size: 128 or higher
+
+[[<- Prev|Mapping:-Configuring-Entities]] [[Next ->|Lightmap Baking:-Diffuse]]
