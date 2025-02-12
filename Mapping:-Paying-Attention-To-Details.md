@@ -16,3 +16,5 @@ Let's see the problem in action...
 *Pro Tip: World meshes marked as both Collision and Detail still contribute to the collision pass. To avoid performance problems, always create separate, low-poly collision meshes for complex objects.*
 
 *Pro Tip: Empties marked as "Occlusion" planes can be used to specify bsptree and octree cuts manually, similar to Radiant/Hammer "Hint" brushes. Recommended for experienced mappers only.*
+
+[[<- Prev|Mapping:-Thinking-Outside-The-Box]] [[Next ->|Mapping:-Configuring-Materials]]
