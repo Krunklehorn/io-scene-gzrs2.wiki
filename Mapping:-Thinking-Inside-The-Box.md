@@ -12,4 +12,4 @@ To get started, we'll create a simple box...
 
 *Pro Tip: The character collision cylinder is only 1.8m tall, but mappers should keep ceilings at least 3 meters high to account for the third-person camera.*
 
-[[<- Prev|Installation-and-Usage]] [[Next ->|Mapping:-Thinking-Outside-The-Box]
+[[<- Prev|Installation-and-Usage]] [[Next ->|Mapping:-Thinking-Outside-The-Box]]
