@@ -14,3 +14,5 @@ Since we only want surface lighting, we have to denoise manually.
 9. Switch the image editor to your original, noisy lightmap and select "Image->Reload". Presto!
 10. Double check that your bake mesh's type is set to "None".
 11. Export and test.
+
+[[<- Prev|Lightmap Baking:-Diffuse]] [[Next ->|Bonus:-Ambient-Occlusion]]
