@@ -13,7 +13,7 @@ Things like spawn points, powerups and ambient sounds are configured using empti
 
 *Coming soon: A full description of all empty types. In the meantime, feel free to play around with their settings.*
 
-[[<- Prev|Mapping:-Configuring-Lights]]  
+[[<- Prev|Visuals:-Configuring-Lights]]  
 
 [[Cloth Physics ->|Bonus:-Cloth-Physics]]  
 
