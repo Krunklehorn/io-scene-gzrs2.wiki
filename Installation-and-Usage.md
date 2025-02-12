@@ -15,4 +15,4 @@
     * Warnings and errors are displayed in the [Info area](https://docs.blender.org/manual/en/latest/interface/window_system/areas.html).
     * Logging outputs to the [System console](https://docs.blender.org/manual/en/latest/advanced/command_line/launch/windows.html#:~:text=To%20display%20the,Toggle%20System%20Console), not the Python console.
 
-[[Next ->|Architecture:-Thinking-Inside-The-Box]]
+[[<- Prev|https://github.com/Krunklehorn/io-scene-gzrs2/wiki]] [[Next ->|Architecture:-Thinking-Inside-The-Box]]
