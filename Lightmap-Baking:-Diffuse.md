@@ -10,3 +10,5 @@
     * Keep sample count low for now, we denoise manually and you can always rebake later.
     * For a final bake, anything above 1024 samples is probably overkill.
 6. Save your image to the same directory as your .blend project. This is NOT your lightmap yet, it's only the image data.
+
+[[<- Prev|Lightmap Baking:-Preparation]] [[Next ->|Lightmap Baking:-Denoise and Export]]
