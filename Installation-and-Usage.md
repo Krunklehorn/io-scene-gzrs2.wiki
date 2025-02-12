@@ -1,4 +1,4 @@
-1. Download the latest release from [the GitHub page](https://github.com/Krunklehorn/io-scene-gzrs2):
+1. Download the latest release from the GitHub page:
     * Do not extract the files!
 2. Open Blender and navigate to Edit -> Preferences -> Add-ons -> Install from Disk...
 3. Select the .zip file and make sure the plugin is enabled in the list.
