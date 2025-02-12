@@ -1,4 +1,4 @@
-[[Home|https://github.com/Krunklehorn/io-scene-gzrs2/wiki]]
+[[Home|https://github.com/Krunklehorn/io-scene-gzrs2/wiki]]  
 [[Installation and Usage|Installation-and-Usage]]
   * Architecture
     * [[Thinking Inside The Box|Architecture:-Thinking-Inside-The-Box]]
