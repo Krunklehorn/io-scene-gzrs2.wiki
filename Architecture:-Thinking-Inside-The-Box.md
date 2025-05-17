@@ -13,3 +13,5 @@ To get started, we'll create a simple box...
 *Pro Tip: Keep ceilings at least 5 meters above the floor to account for the third-person camera. For reference, the character collision cylinder is 1.8m tall.*
 
 [[<- Prev|Installation-and-Usage]] [[Next ->|Architecture:-Thinking-Outside-The-Box]]
+
+![blender_bPqT0jtpUj](https://github.com/user-attachments/assets/69d4377b-7b58-49ad-a8d9-3b676dc460fd)
