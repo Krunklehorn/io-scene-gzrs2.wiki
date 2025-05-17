@@ -13,3 +13,6 @@ During development it may be convenient to join all meshes into one. This is fin
 7. Export and test.
 
 [[<- Prev|Architecture:-Paying-Attention-To-Details]] [[Next ->|Visuals:-Configuring-Lights]]
+
+![blender_FKWg5goKTH](https://github.com/user-attachments/assets/020ad2c3-1fe8-4472-85da-94f1250f5533)
+![_20250517_184716 2025-05-17 18-47-16-157](https://github.com/user-attachments/assets/1ef45cf6-34e5-4cca-bb96-1aa773cea722)
