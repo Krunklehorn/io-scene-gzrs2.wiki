@@ -13,3 +13,6 @@ Instead of managing two versions of our map, one visual and one physical, we can
 *Pro Tip: Re-import the resulting .col file and look at the mesh labeled "_Solid". See how it cuts off beyond the fake ceiling? All that space up there can be filled with whatever you want. The same can be done for windows, walkways and other openings. If you separate external geometry but keep openings sealed by collision, you can surround your maps with trees, buildings, mountains or even a giant sky prop. This is the basic technique used by MAIET in all outdoor maps.*
 
 [[<- Prev|Architecture:-Thinking-Inside-The-Box]] [[Next ->|Architecture:-Paying-Attention-To-Details]]
+
+![blender_SM5qQcQJek](https://github.com/user-attachments/assets/073a9ced-069c-4f91-9594-a6b93bde5330)
+![_20250517_183439 2025-05-17 18-34-39-601](https://github.com/user-attachments/assets/e48613c1-0827-4d6f-b352-ae9a77487ad4)
