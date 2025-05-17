@@ -15,3 +15,4 @@ To get started, we'll create a simple box...
 [[<- Prev|Installation-and-Usage]] [[Next ->|Architecture:-Thinking-Outside-The-Box]]
 
 ![blender_bPqT0jtpUj](https://github.com/user-attachments/assets/69d4377b-7b58-49ad-a8d9-3b676dc460fd)
+![_20250517_183003 2025-05-17 18-30-03-726](https://github.com/user-attachments/assets/e6cab2db-a2e9-48c3-a483-1d4d27f912dc)
