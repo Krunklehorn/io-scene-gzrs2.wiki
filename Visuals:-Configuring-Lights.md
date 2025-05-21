@@ -7,7 +7,7 @@ To get around this, the plugin has a translation layer for approximating light d
     * If your geometry appears black, navigate to the world tab and run "Toggle Lightmap Mix" or try re-applying your presets.
 3. Use the fly controls (Shift + ~) to move the view inside your map's boundary.
 4. Set the light's color as you please.
-5. Instead of modifying the light's power directly, use the "Recalculate Lights & Fog" button after tweaking the Realspace panel settings.
+5. Instead of modifying the light's power directly, tweak the Realspace panel settings and use the "Recalculate Lights & Fog" button.
     * The values listed under "Render" are global. They affect all lights in the scene.
 6. Keep the light's "Intensity" field at 1 and configure the "Attenuation End" field (measured in meters) until the light is bright enough.
 7. Export and test. Notice that the world itself has no shading, only the player character is lit.
