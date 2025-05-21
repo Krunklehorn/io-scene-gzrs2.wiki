@@ -9,7 +9,7 @@ Things like spawn points, powerups and ambient sounds are configured using empti
 5. Move the entities wherever you please. The spawn empty's local y-axis points in the direction the player will face, while the sound empty may need it's size or shape adjusted.
 6. Export and test.
 
-*Gotcha: Powerups never spawn if your test client creates a fake match with no gametype. Make sure your testing client is setup to handle this.*
+*Gotcha: Powerups never spawn if your test client creates a fake match with no gametype.*
 
 *Coming soon: A full description of all empty types. In the meantime, feel free to play around with their settings.*
 
