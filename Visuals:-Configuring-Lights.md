@@ -10,6 +10,6 @@ To get around this, the plugin has a translation layer for approximating light d
 5. Instead of modifying the light's power directly, tweak the Realspace panel settings and use the "Recalculate Lights & Fog" button.
     * The values listed under "Render" are global. They affect all lights in the scene.
 6. Keep the light's "Intensity" field at 1 and configure the "Attenuation End" field (measured in meters) until the light is bright enough.
-7. Export and test. Notice that the world itself has no shading, only the player character is lit.
+7. Export and test. Notice that the world itself has no shading, only the player character is lit. We will handle this later.
 
 [[<- Prev|Visuals:-Configuring-Materials]] [[Next ->|Gameplay:-Configuring-Entities]]
