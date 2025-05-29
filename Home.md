@@ -4,6 +4,7 @@
 
 ### Known Issues
 
+* **RE-EXPORT NOT WORKING** - Most maps will require touch ups to be ready for export again. Collision data in particular will never be immediately re-useable. Collision meshes have their type is set to 'Raw' upon import, indicating that you, the mapper, must clean them up first.
 * **FALLING THROUGH FLOOR** - You must ensure collision meshes are completely sealed!
   * Collision geometry should form a closed surface with no overlaps, holes or concave polygons.
   * Collision geometry should should appear red when viewed from out of bounds through the 'Face Orientation' overlay.
@@ -11,7 +12,6 @@
 * **PROPS WON'T SHOW UP** - Props (.elu) have a "Filename" property which the exporter writes to .rs.xml under 'OBJECTLIST'.
   * The props themselves must be exported through the .elu exporter by setting the filter mode to "Selected".
   * Flag props have a strict naming convention, refer to the guide for details.
-* **RE-EXPORT IS UNTESTED** - Don't expect it to work without some effort, most vanilla maps require touch ups.
 * **CRITICAL ERROR** - You probably have a concave polygon somewhere. Try running Cleanup->Split Concave Faces or turn on the Mesh Analyzer and set it to "Degenerate".
 
 #### Get started [[here|Installation-and-Usage]]!
