@@ -12,6 +12,6 @@
 * **PROPS WON'T SHOW UP** - Props (.elu) have a "Filename" property which the exporter writes to .rs.xml under 'OBJECTLIST'.
   * The props themselves must be exported through the .elu exporter by setting the filter mode to "Selected".
   * Flag props have a strict naming convention, refer to the guide for details.
-* **CRITICAL ERROR** - You probably have a concave polygon somewhere. Try running Cleanup->Split Concave Faces or turn on the Mesh Analyzer and set it to "Degenerate".
+* **CRITICAL ERROR** - You probably have a concave polygon somewhere. Try running Cleanup->Split Concave Faces or turn on the Mesh Analyzer and set it to "Degenerate". If you're still stuck, contact Krunk#6051 on Discord.
 
 #### Get started [[here|Installation-and-Usage]]!
