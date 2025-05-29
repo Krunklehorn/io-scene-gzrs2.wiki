@@ -1,6 +1,8 @@
 The plugin adds a custom type system for managing Realspace2 data.
 
-Look for the panel labeled "Realspace" in the World, Object, Object Properties and Material tabs to configure these properties.
+Look for the panel labeled "Realspace" in the World, Object Properties and Material tabs to configure these properties.
+
+![blender_CD8hEstHA2](https://github.com/user-attachments/assets/2e6e2e7e-29eb-4f82-bc93-d316b29bb976)
 
 To get started, we'll create a simple box...
 
