@@ -2,7 +2,7 @@ Realspace uses the nearest dynamic light source to light player models at runtim
 
 To get around this, the plugin has a translation layer for approximating light data and keeping the result synchronized between both engines.
 
-1. Add a light to the scene and set it's type to "Dynamic". Only point lights are supported at runtime.
+1. Add a light to the scene and set it's type to "Dynamic". Only point lights are supported.
 2. Switch your viewport shading mode to "Display Render Preview".
     * If your geometry appears black, navigate to the world tab and run "Toggle Lightmap Mix" or try re-applying your presets.
 3. Use the fly controls (Shift + ~) to move the view inside your map's boundary.
