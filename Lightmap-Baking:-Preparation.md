@@ -38,4 +38,4 @@ To add some depth to the scene, we have to bake a lightmap...
 
 ![blender_QTuFXJ343v](https://github.com/user-attachments/assets/e05f73fc-b543-41ed-b40b-9fd9d01e433a)
 ![blender_rr95O19MHT](https://github.com/user-attachments/assets/1d318d84-e624-4f3b-82d3-db041ba6af53)
-![blender_BGlKNyKCSg](https://github.com/user-attachments/assets/6701490c-0f19-4de7-89cf-d247e318e5fb)
+![blender_BGlKNyKCSg](https://github.com/user-attachments/assets/5ef440ad-39d5-42fd-a6ad-e566f63712c8)
