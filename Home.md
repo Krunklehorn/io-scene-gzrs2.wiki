@@ -16,3 +16,5 @@
 * **CRITICAL ERROR** - You probably have a concave polygon somewhere. Try running Cleanup->Split Concave Faces or turn on the Mesh Analyzer and set it to "Degenerate". If you're still stuck, contact Krunk#6051 on Discord.
 
 ## Get started [[here|Installation-and-Usage]]!
+
+![blender_Sow4qYbzH2](https://github.com/user-attachments/assets/b904b904-3684-4fbf-997c-9764c6b81ee4)
