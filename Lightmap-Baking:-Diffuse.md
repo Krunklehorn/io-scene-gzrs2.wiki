@@ -2,7 +2,8 @@ Lightmap baking is a very delicate process. Blender is very picky about things s
 
 Luckily, the plugin has an operation to help you prepare for each bake. Let's setup our lightmap as follows...
 
-1. In the Image Editor, create a new image with no alpha channel. Give it square, power-of-two dimensions. 1024x1024 is fine.
+1. In the Image Editor, create a new image with no alpha channel.
+    * Give it square, power-of-two dimensions. 1024x1024 is fine.
 2. Navigate to World->Realspace and assign the new image to the "Lightmap" field.
 3. Run both "Recalculate Lights & Fog" and "Prepare for Bake" operations.
     * If you make changes to the scene, always come back to recalculate and prepare before you start baking again.
