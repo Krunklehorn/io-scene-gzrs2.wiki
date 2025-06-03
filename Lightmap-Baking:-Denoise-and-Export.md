@@ -15,7 +15,7 @@ For Realspace, we only want lighting, so we have to denoise manually...
 10. Double check that your bake mesh's type is set to "None".
 11. Export your map and test.
 
-*Gotcha: Props use dynamic lights, not lightmaps. That's why the cloth flag looks so bright. MAIET's flag textures were manually painted to make them fit with their surrounding geometry. If you're savvy, you can setup a unique diffuse texture for each of your props, then bake and composite lightmap color directly to them.*
+*Gotcha: Props use dynamic lights, not lightmaps. That's why the cloth flag looks so bright. MAIET's flag textures were manually painted to make them fit with their surrounding geometry. If you're savvy, you can setup a unique diffuse texture for each of your props, then bake and composite lightmap color directly to them, though it may not animate well if the contrast is too high.*
 
 [[<- Prev|Lightmap Baking:-Diffuse]] [[Next ->|Bonus:-Ambient-Occlusion]]
 
