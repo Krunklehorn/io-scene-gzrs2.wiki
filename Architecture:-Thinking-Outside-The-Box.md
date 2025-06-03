@@ -7,8 +7,9 @@ Instead of managing two versions of our map, one visual and one physical, we can
 1. Select the ceiling and separate it (P) to it's own mesh.
 2. Set this new mesh's type to "Collision" and delete all its materials.
 3. Back in the original mesh, select the edges of the opening and extrude them (E) higher, then seal (F) them, and separate (P) them to a new mesh.
-5. Give the new mesh a new material with a different color. Keep it's type as "World" but disable "Collision".
-4. Export and test. You should be able to run up the wall, but not pass beyond an invisible ceiling.
+4. Give the new mesh a new material with a different "Diffuse" color. Keep it's type as "World" but disable "Collision".
+    * Gotcha: At this time, material colors don't affect Blender's viewport. This will be addressed in a future update.
+5. Export and test. You should be able to run up the wall, but not pass beyond an invisible ceiling.
 
 *Pro Tip: Re-import the resulting .col file and look at the mesh labeled "_Solid". See how it cuts off beyond the fake ceiling? All that space up there can be filled with whatever you want. The same can be done for windows, walkways and other openings. If you separate external geometry but keep openings sealed by collision, you can surround your maps with trees, buildings, mountains or even a giant sky prop. This is the basic technique used by MAIET in all outdoor maps.*
 
