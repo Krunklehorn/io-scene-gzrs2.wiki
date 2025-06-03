@@ -1,4 +1,4 @@
-1. Create a new image with no alpha channel. Give it square, power-of-two dimensions. 1024x1024 is fine.
+1. In the Image Editor, create a new image with no alpha channel. Give it square, power-of-two dimensions. 1024x1024 is fine.
 2. Navigate to World->Realspace and assign the new image to the "Lightmap" field.
 3. Navigate to the world tab then run both "Recalculate Lights & Fog" and "Prepare for Bake".
     * If you make changes to the scene, always come back to recalculate and prepare before you start baking again.
@@ -10,6 +10,16 @@
     * After making some changes, be sure to hit "Recalculate Lights & Fog" and "Prepare for Bake" before re-baking.
     * Keep sample count low for now, we denoise manually and you can always rebake later.
     * For a final bake, anything above 1024 samples is probably overkill.
-6. Save your image to the same directory as your .blend project. **This is NOT your lightmap yet, only the image data.**
+6. In the Image Editor, navigate to Image->Save As and save your image to the same directory as your .blend project with the following settings...
+    * File Format: PNG
+    * Color: RGB
+    * Color Depth: 16
+    * Color Space sRGB
+
+**This is NOT your lightmap yet, only the image data.**
 
 [[<- Prev|Lightmap Baking:-Preparation]] [[Next ->|Lightmap Baking:-Denoise and Export]]
+
+![blender_oOCnwP4rQG](https://github.com/user-attachments/assets/493f520c-225b-4f1b-9a8f-8ef1fee4f08c)
+![blender_PYdBkQQYI9](https://github.com/user-attachments/assets/75574031-a42f-46a2-8d0f-c453a992ef65)
+![blender_tsht2Etm65](https://github.com/user-attachments/assets/2312e552-1dbc-450a-9106-a427b5ae5133)
