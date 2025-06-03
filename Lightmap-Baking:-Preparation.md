@@ -4,7 +4,7 @@ To add some depth to the scene, we have to bake a lightmap...
 
 1. Add a second UV channel to all your world meshes and unwrap them as you please.
     * Blender's default "Lightmap Pack" works fine but it disconnects all faces and is very wasteful.
-    * Manually adding seams, unwrapping and packing a lightmap is guaranteed to add hair to your chest. This is an artform, treat it like one.
+    * Manually adding seams, unwrapping and packing a lightmap is guaranteed to add hair to your chest. This is an art form, treat it like one.
     * Beware 3rd party lightmap plugins that mess with the shader node configuration.
 2. Organize your project data into collections: one for meshes, one for empties, one for lights and one more labeled "Bake".
 3. Duplicate ALL of your meshes and join them (Ctrl + J) into one.
