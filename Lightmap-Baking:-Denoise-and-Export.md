@@ -24,7 +24,7 @@ For Realspace, we only want lighting, so we have to denoise manually...
 
 Notice the ugly dithering? Realspace's lightmap exporter has to squash the value range because the client scales it back up at runtime. Why? No reason. Just MAIET things.
 
-Unfortunately, all vanilla lightmaps and clients suffer from this oversight. Luckily, a solution has been developed in the form of an experimental "v4" lightmap. This version fixes the "MOD4" bug, supports the full 0-255 color range and offers DXT pre-compression for faster load times. Lightmap resolutions of up to 8k are viable!
+Unfortunately, all vanilla lightmaps and clients suffer from this oversight. Luckily, a solution has been developed in the form of an experimental "v4" lightmap. This version fixes the "MOD4" bug, supports the full 0-255 color range and offers DXT pre-compression for faster load times. Lightmap resolutions of up to 8k are now viable! See below for a comparison.
 
 This upgrade requires client changes and thus is for private servers only. V4 lightmaps do not work with vanilla GunZ. If interested, contact Krunk#6051 for information on how to implement this.
 
