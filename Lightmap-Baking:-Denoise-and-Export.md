@@ -16,5 +16,6 @@ For Realspace, we only want lighting, so we have to denoise manually...
 11. Export your map and test.
 
 ![blender_O4LFAdcByW](https://github.com/user-attachments/assets/92889c2d-726e-4a33-a803-693e40f47fb5)
+![_20250603_030138 2025-06-03 03-01-38-799](https://github.com/user-attachments/assets/111c5276-220a-4e39-a33a-ab8c1c74e31d)
 
 [[<- Prev|Lightmap Baking:-Diffuse]] [[Next ->|Bonus:-Ambient-Occlusion]]
