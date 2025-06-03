@@ -1,4 +1,4 @@
-Blender's denoiser currently only applies to the 'Combined' pass, which includes the surface color.
+Blender's denoiser currently only applies to the 'Combined' pass, which includes the surface texture.
 
 Since we only want surface lighting, we have to denoise manually.
 
