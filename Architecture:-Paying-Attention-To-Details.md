@@ -1,6 +1,6 @@
 Map generation doesn't work well with dense, thin or curved geometry. Don't stick a 300k polygon toothpick in a room full of exploding barrels.
 
-More generally, objects placed in a map for ornament or clutter should either be Props, or be World meshes marked as "Detail". Either option prevents cutting nearby geometry during bsptree generation. It should always be used for things like cars, telephone poles, statues, flower pots etc.
+More generally, objects placed in a map for ornament or clutter should be marked as "Detail". This prevents a mesh from cutting nearby geometry during bsptree generation. It should always be used for things like cars, telephone poles, statues, flower pots etc.
 
 Let's see the problem in action...
 
