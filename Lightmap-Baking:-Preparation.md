@@ -36,6 +36,6 @@ To add some depth to the scene, we have to bake a lightmap...
 
 [[Next ->|Lightmap Baking:-Diffuse]]
 
-![blender_QTuFXJ343v](https://github.com/user-attachments/assets/f43616cc-bfce-464a-8f39-12ba2095bd8b)
+![blender_QTuFXJ343v](https://github.com/user-attachments/assets/e05f73fc-b543-41ed-b40b-9fd9d01e433a)
 ![blender_rr95O19MHT](https://github.com/user-attachments/assets/1d318d84-e624-4f3b-82d3-db041ba6af53)
 ![blender_ZPi1aBFEXX](https://github.com/user-attachments/assets/fd6b2099-84f9-4287-9fd0-6afa9e8daf09)
