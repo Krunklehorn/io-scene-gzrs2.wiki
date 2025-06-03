@@ -19,7 +19,7 @@ Let's see the problem in action...
 
 [[<- Prev|Architecture:-Thinking-Outside-The-Box]] [[Next ->|Visuals:-Configuring-Materials]]
 
-![blender_3nKjOMIjyS](https://github.com/user-attachments/assets/77dcf52f-b415-418f-80aa-487db9bc201a)
+![blender_8FdgSfEyNx](https://github.com/user-attachments/assets/49c65bbe-b775-4020-a65d-afc04a77f6c0)
 ![blender_NCoqzLvyQH](https://github.com/user-attachments/assets/84533ca4-0d38-46f1-bca3-e7d87b0eb0d5)
 ![blender_mz08bt6LXz](https://github.com/user-attachments/assets/bc5405ac-2d70-4cb7-8235-8a32856686be)
 
