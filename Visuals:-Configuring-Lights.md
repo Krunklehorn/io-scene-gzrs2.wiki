@@ -12,4 +12,8 @@ To get around this, the plugin has a translation layer for approximating light d
 6. A good starting point is to keep the light's "Intensity" field at 1 and configure the "Attenuation End" field until the light is bright enough.
 7. Export and test. Notice that the player character is lit, but the world itself has no shading. We will handle this later.
 
+![blender_f5joWN5uPo](https://github.com/user-attachments/assets/1f20cb72-09a9-4e34-830c-7fad0ee22591)
+![blender_n1IfE3mqJJ](https://github.com/user-attachments/assets/20d933ca-bc84-40f8-9218-5d103ce26b6e)
+![_20250602_225700 2025-06-02 22-57-00-353](https://github.com/user-attachments/assets/1047e867-8c3c-412e-9de8-320e7125cae4)
+
 [[<- Prev|Visuals:-Configuring-Materials]] [[Next ->|Gameplay:-Configuring-Entities]]
