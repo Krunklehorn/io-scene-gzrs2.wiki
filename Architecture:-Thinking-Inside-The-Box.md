@@ -4,7 +4,7 @@ Look for the panel labeled "Realspace" in the World, Object Properties and Mater
 
 If you are confused what any of these controls do, try hovering over them for a brief description.
 
-![blender_CD8hEstHA2](https://github.com/user-attachments/assets/2e6e2e7e-29eb-4f82-bc93-d316b29bb976)
+![blender_pl3P5MKQcb](https://github.com/user-attachments/assets/eb132565-0525-4300-b776-d5585c5e77fd)
 
 To get started, we'll create a simple box...
 
