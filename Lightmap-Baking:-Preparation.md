@@ -1,4 +1,6 @@
-Lights in Realspace don't affect world geometry. To add some depth to the scene, we have to bake a lightmap.
+Lights in Realspace don't affect world geometry.
+
+To add some depth to the scene, we have to bake a lightmap...
 
 1. Add a second UV channel to all your world meshes and unwrap them as you please.
     * Blender's default "Lightmap Pack" works fine but it disconnects all faces and is very wasteful.
