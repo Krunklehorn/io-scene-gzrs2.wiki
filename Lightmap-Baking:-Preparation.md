@@ -13,7 +13,7 @@ To add some depth to the scene, we have to bake a lightmap...
     * Beware 3rd party lightmap plugins that mess with the shader node configuration!
 4. Duplicate ALL of your meshes and join them (Ctrl + J) into one.
 5. Put the result in your "Bake" collection and set it's type to "None".
-6. Toggle the "Disable In Renders" switch OFF on your source mesh collections.
+6. Toggle the "Disable In Renders" switch OFF for all collections other than "Lights" and "Bake".
 7. Navigate to the Output->Output panel and set the following fields...
     * File Format: PNG
     * Color: RGB
