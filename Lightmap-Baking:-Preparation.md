@@ -10,7 +10,7 @@ To add some depth to the scene, we have to bake a lightmap...
     * Manually adding seams, unwrapping and packing is guaranteed to add hair to your chest. This is an art form, treat it like one.
     * You can select multiple faces across multiple meshes to allow the unwrap to consider them all in one action.
       * Make sure each mesh is set to the correct UV channel before editing!
-    * Beware 3rd party lightmap plugins that mess with the shader node configuration.
+    * Beware 3rd party lightmap plugins that mess with the shader node configuration!
 4. Duplicate ALL of your meshes and join them (Ctrl + J) into one.
 5. Put the result in your "Bake" collection and set it's type to "None".
 6. Toggle the "Disable In Renders" switch OFF on your source mesh collections.
