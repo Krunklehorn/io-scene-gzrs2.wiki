@@ -13,7 +13,7 @@ Let's see the problem in action...
 7. Open the project again, select the icosphere and enable the "Detail" switch.
 8. Save, export, re-import and test again. Much cleaner.
 
-*Pro Tip: World meshes marked as both Collision and Detail still contribute to the collision pass. To avoid performance problems, always create separate, low-poly collision meshes for complex objects.*
+*Pro Tip: World meshes marked as both Collision and Detail still contribute to the bsptree of the collision pass. To avoid performance problems, always create separate, low-poly collision meshes for complex objects.*
 
 *Pro Tip: Empties marked as "Occlusion" planes can be used to specify bsptree and octree cuts manually, similar to Radiant/Hammer "Hint" brushes. Recommended for experienced mappers only.*
 
