@@ -13,7 +13,7 @@
   * Props themselves must be exported manually, with the same filename, through the .elu exporter.
     * Setting the filter mode to "Selected" makes this quick and easy.
     * Flag props have a strict naming convention, refer to the guide on cloth physics for details.
-* **CRITICAL ERROR** - You probably have a concave polygon somewhere. Try using the "Pre-process Geometry" operator or turn on the Mesh Analyzer and set it to "Intersect". If you're still stuck, contact Krunk#6051 on Discord.
+* **CRITICAL ERROR** - You probably have a concave polygon somewhere. Try using the "Pre-process Geometry" operator or turn on the Mesh Analyzer and set it to "Intersect" to search for issues. If you're still stuck, contact Krunk#6051 on Discord.
 
 ## Get started [[here|Installation-and-Usage]]!
 
