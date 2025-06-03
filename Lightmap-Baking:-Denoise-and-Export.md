@@ -1,6 +1,6 @@
-Blender's denoiser currently only applies to the 'Combined' pass, which includes the surface texture.
+Blender's denoiser currently only applies to the 'Combined' pass, which includes both surface color and lighting.
 
-Since we only want surface lighting, we have to denoise manually.
+For Realspace, we only want lighting, so we have to denoise manually...
 
 1. Open the compositor, enable "Use Nodes" and delete all the nodes inside.
 2. Add a "Viewer" node and disable alpha.
