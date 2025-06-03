@@ -12,7 +12,7 @@ Luckily, the plugin has an operation to help you prepare for each bake. Let's se
     * If this simple bake is super slow, search the internet about enabling "GPU Compute" to verify your graphics card is being utilized.
 5. Once finished, navigate to the world tab and toggle "Lightmap Mix" to check the result.
     * If everything looks super bright, first try toggling "Lightmap Mod4" before tweaking any lights. Keep it on the darker setting.
-    * Keep sample count low for now, we denoise manually and you can always rebake later.
+    * Keep sample count low during development. We denoise manually and you can always rebake with more samples later.
     * For a final bake, anything above 1024 samples is probably overkill.
 6. In the Image Editor, navigate to Image->Save As and save your image to the same directory as your .blend project. Use the following settings...
     * File Format: PNG
