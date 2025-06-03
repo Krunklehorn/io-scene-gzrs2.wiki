@@ -1,6 +1,6 @@
-Lightmap baking is a very delicate process. Blender is very picky about things such as the active selection, active UV layer, active image node, and so on.
+Lightmap baking is a very delicate process. Blender is very picky about things such as the active selection, active UV layer, active image node, and so on. Furthermore, if the lightmap is enabled during the bake process, it will influence the result in a feedback loop. You don't want this!
 
-Luckily, the plugin can help you prepare for each bake. Let's setup our lightmap as follows...
+Luckily, the plugin has an operation to help you prepare for each bake. Let's setup our lightmap as follows...
 
 1. In the Image Editor, create a new image with no alpha channel. Give it square, power-of-two dimensions. 1024x1024 is fine.
 2. Navigate to World->Realspace and assign the new image to the "Lightmap" field.
