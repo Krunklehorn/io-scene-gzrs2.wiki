@@ -12,7 +12,7 @@
 * **PROPS WON'T SHOW UP** - Props (.elu) have a "Filename" property which the exporter writes to the .rs.xml file under the 'OBJECTLIST' tag. Realspace requires these to match and load an .elu from the same directory as your map.
   * Props themselves must be exported manually, with the same filename, through the .elu exporter.
     * Setting the filter mode to "Selected" makes this quick and easy.
-  * Flag props have a strict naming convention, refer to the guide for details.
+    * Flag props have a strict naming convention, refer to the guide for details.
 * **CRITICAL ERROR** - You probably have a concave polygon somewhere. Try running Cleanup->Split Concave Faces or turn on the Mesh Analyzer and set it to "Degenerate". If you're still stuck, contact Krunk#6051 on Discord.
 
 #### Get started [[here|Installation-and-Usage]]!
