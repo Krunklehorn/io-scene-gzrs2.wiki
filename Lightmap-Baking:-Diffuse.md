@@ -8,7 +8,7 @@ Luckily, the plugin has an operation to help you prepare for each bake. Let's se
 3. Run both "Recalculate Lights & Fog" and "Prepare for Bake" operations.
     * If you make changes to the scene, always come back to recalculate and prepare before you start baking again.
 4. Navigate to Render->Bake and make sure your bake mesh is selected. Hit that Bake button and wait.
-    * On a good GPU, a 1024x1024 bake at 16 samples should finish within a few seconds.
+    * On a good GPU, a 1024x1024 bake at 16 samples should finish within a minute.
     * If this simple bake is super slow, search the internet about enabling "GPU Compute" to verify your graphics card is being utilized.
 5. Once finished, navigate to the world tab and toggle "Lightmap Mix" to check the result.
     * If everything looks super bright, first try toggling "Lightmap Mod4" before tweaking any lights. Keep it on the darker setting.
