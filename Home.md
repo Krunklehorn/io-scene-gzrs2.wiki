@@ -9,8 +9,9 @@
   * Collision geometry should form a closed surface with no overlaps, holes or concave polygons.
   * Collision geometry should should appear red when viewed from out of bounds through the 'Face Orientation' overlay.
   * Future updates *may* address this with leak detection, orientation checks and/or CSG union pre-processing.
-* **PROPS WON'T SHOW UP** - Props (.elu) have a "Filename" property which the exporter writes to .rs.xml under 'OBJECTLIST'.
-  * The props themselves must be exported through the .elu exporter by setting the filter mode to "Selected".
+* **PROPS WON'T SHOW UP** - Props (.elu) have a "Filename" property which the exporter writes to .rs.xml under 'OBJECTLIST'. Realspace requires this to load and display your prop.
+  * Props themselves must be exported manually, with the same filename, through the .elu exporter.
+    * Setting the filter mode to "Selected" makes this quick and easy.
   * Flag props have a strict naming convention, refer to the guide for details.
 * **CRITICAL ERROR** - You probably have a concave polygon somewhere. Try running Cleanup->Split Concave Faces or turn on the Mesh Analyzer and set it to "Degenerate". If you're still stuck, contact Krunk#6051 on Discord.
 
