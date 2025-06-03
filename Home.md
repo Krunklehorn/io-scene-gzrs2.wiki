@@ -2,7 +2,7 @@
 
 **This guide assumes you have a basic knowledge of Blender.**
 
-### Known Issues
+## Known Issues
 
 * **RE-EXPORT NOT WORKING** - Most maps will require touch ups to be ready for export again. Collision data in particular will never be immediately re-useable. Collision meshes have their type is set to 'Raw' upon import, indicating that you, the mapper, must clean them up first.
 * **FALLING THROUGH FLOOR** - You must ensure collision meshes are completely sealed!
@@ -15,4 +15,4 @@
     * Flag props have a strict naming convention, refer to the guide on cloth physics for details.
 * **CRITICAL ERROR** - You probably have a concave polygon somewhere. Try running Cleanup->Split Concave Faces or turn on the Mesh Analyzer and set it to "Degenerate". If you're still stuck, contact Krunk#6051 on Discord.
 
-#### Get started [[here|Installation-and-Usage]]!
+### Get started [[here|Installation-and-Usage]]!
