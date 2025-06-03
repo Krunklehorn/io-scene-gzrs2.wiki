@@ -17,6 +17,6 @@
 
 ***Don't update Blender's major version. This plugin will only support the v4.2 branch until further notice.***
 
-![Beta Select](https://github.com/Krunklehorn/io-scene-gzrs2/blob/main/meta/steambetaselect_241122.jpg)
-
 [[<- Prev|https://github.com/Krunklehorn/io-scene-gzrs2/wiki]] [[Next ->|Architecture:-Thinking-Inside-The-Box]]
+
+![Beta Select](https://github.com/Krunklehorn/io-scene-gzrs2/blob/main/meta/steambetaselect_241122.jpg)
