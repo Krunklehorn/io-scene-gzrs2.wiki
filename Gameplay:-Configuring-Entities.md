@@ -10,8 +10,6 @@ Things like spawn points, powerups and ambient sounds are configured using empti
 6. Export and test. You should spawn at your spawn point and be able to hear your ambient sound when your character is within range.
   * Gotcha: Powerups never spawn if your test client creates a fake match with no gametype. Refer to a GunZ client programmer on how to set that up properly.
 
-![blender_a54kT8F7E7](https://github.com/user-attachments/assets/584a46fb-daee-454e-9ee9-5357a7d21876)
-
 *Coming soon: A full description of all empty types. In the meantime, feel free to play around with their settings.*
 
 [[<- Prev|Visuals:-Configuring-Lights]]  
@@ -19,3 +17,5 @@ Things like spawn points, powerups and ambient sounds are configured using empti
 [[Cloth Physics ->|Bonus:-Cloth-Physics]]  
 
 [[Lightmap Baking ->|Lightmap Baking:-Preparation]]
+
+![blender_a54kT8F7E7](https://github.com/user-attachments/assets/584a46fb-daee-454e-9ee9-5357a7d21876)
