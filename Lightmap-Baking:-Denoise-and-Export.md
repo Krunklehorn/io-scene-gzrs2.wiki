@@ -13,6 +13,8 @@ For Realspace, we only want lighting, so we have to denoise manually...
     * Make sure it's a PNG set to RGB at 16 bits! Blender likes to switch back to 8 all the time. It's annoying.
 9. Switch the image editor to your original, noisy lightmap and select "Image->Reload". Presto!
 10. Double check that your bake mesh's type is set to "None".
-11. Export and test.
+11. Export your map and test.
+
+![blender_O4LFAdcByW](https://github.com/user-attachments/assets/92889c2d-726e-4a33-a803-693e40f47fb5)
 
 [[<- Prev|Lightmap Baking:-Diffuse]] [[Next ->|Bonus:-Ambient-Occlusion]]
