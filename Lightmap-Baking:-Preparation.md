@@ -6,7 +6,7 @@ To add some depth to the scene, we have to bake a lightmap...
     * Leave "Colored" and "Additive" materials out of this process.
 2. Organize your project data into collections: one for world meshes, one for collision meshes, one for props, one for empties, one for lights and one more labeled "Bake".
 3. For each world mesh, add a second UV channel and unwrap it as you please.
-    * Blender's default "Lightmap Pack" is decent, but it disconnects all edges and is very wasteful of space.
+    * Blender's default "Lightmap Pack" is decent, but it disconnects all edges, doesn't maintain relative quad sizes and is very wasteful of space.
     * Manually adding seams, unwrapping and packing is guaranteed to add hair to your chest. This is an art form, treat it like one.
     * You can select multiple faces across multiple meshes to allow the unwrap to consider them all in one action.
       * Make sure each mesh is set to the correct UV channel before editing!
