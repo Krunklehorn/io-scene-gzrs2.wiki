@@ -4,7 +4,7 @@
 
 ## Known Issues
 
-* **RE-EXPORT NOT WORKING** - Most maps will require touch ups to be ready for export again. Collision data in particular will never be immediately re-useable. Collision meshes have their type is set to 'Raw' upon import, indicating that you, the mapper, must clean them up first.
+* **RE-EXPORT NOT WORKING** - Most maps will require touch ups to be ready for export again. Collision data in particular will never be immediately re-useable. Collision meshes have their type set to 'Raw' upon import, indicating that you, the mapper, must clean them up first.
 * **FALLING THROUGH FLOOR** - You must ensure collision meshes are completely sealed!
   * Collision geometry should form a closed surface with no overlaps, holes or concave polygons.
   * Collision geometry should should appear red when viewed from out of bounds through the 'Face Orientation' overlay.
